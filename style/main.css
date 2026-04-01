@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f3f3f3;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+/* box1-niki */
+.boxes {
+    display: flex;
+
+    gap: 30px !important;
+}
+
+.box2_assd {
+    padding: 11px 0;
+}
+
+.box1 {
+    width: 400px;
+    height: 400px;
+    background-color: #ffffff;
+    margin: 0 auto;
+    border-radius: 20px;
+    padding: 40px 0 20px 30px;
+    box-shadow: 0px 13px 19px 10px #00000012;
+}
+
+.box2 {
+    width: 700px;
+
+    background-color: #ffffff;
+    margin: 0 auto;
+    border-radius: 20px;
+    padding: 40px 20px 20px 30px;
+    box-shadow: 0px 13px 19px 10px #00000012;
+}
+
+.box1_top {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.box2_top {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+
+.box1_bottom input {
+    display: block !important;
+    margin-top: 5px;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 15px 115px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 40px;
+    border: none;
+}
+
+.btn2 {
+    background-color: #007F00;
+    color: white;
+    padding: 15px 112px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 40px;
+    border: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #f3f3f3;
+}
+
+th {
+    text-align: left;
+    padding: 25px;
+    color: #444;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+tr {
+    display: flex !important;
+}
+
+td {
+    padding: 35px 15px 35px 15px;
+    border-bottom: 1px solid #eaecf4;
+    color: #444;
+}
+
+.btns {
+
+    display: flex;
+    gap: 10px;
+
+
+}
+
+tr:hover {
+    background-color: #fcfdff;
+}
+
+.pen_btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    background: #E5E4FF;
+    color: #5F74CB;
+    cursor: pointer;
+}
+
+.box2_bottom {
+    overflow-x: auto;
+}
+
+.btns botton {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.delet_btn {
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    border: none;
+    cursor: pointer;
+    height: 30px;
+    background-color: #FEE0E7;
+    color: #E54E39;
+    border-radius: 5px;
+}
+
+#ffd {
+    background: #007bff;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.name {
+    font-size: 20px;
+    border-radius: 7px;
+    padding: 10px 80px 10px 10px;
+    border: 2px solid #afb1b2;
+    margin-bottom: 15px;
+}
+
+.text {
+    margin-top: 20px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.name:focus {
+    border: 2px solid #007bff;
+    outline: none;
+}
+
+.span {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.jami {
+    background-color: #007bff;
+    color: #ffffff;
+    border-radius: 50px;
+    text-align: center;
+    width: 75px;
+    height: 25px;
+
+}
+
+#app {
+    background-color: #f3f3f3;
+    justify-content: space-between;
+    width: 650px;
+    height: 50px;
+}
+
+#users {
+    justify-content: space-between;
+    width: 650px;
+    height: 50px;
+}
+
+/* user */
+.fa-user-plus {
+    font-size: 27px;
+}
+
+.fa-users {
+    font-size: 27px;
+}
+
+/* ranglar */
+.ranglar {
+    color: #5F74CB;
+    color: #E5E4FF;
+    color: #FEE0E7;
+    color: #E54E39;
+}
+
+
+/* modal */
+.modal {
+    position: fixed;
+    background-color: #ffffff;
+    max-width: 400px;
+    height: 10;
+    width: 100%;
+    z-index: 100;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%, -120%);
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 0 10px 4px #cfbcbc;
+    transition: .2s linear all;
+}
+
+.modal.active {
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.fa-xmark {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}

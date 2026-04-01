@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/main.css">
+    <script src="https://kit.fontawesome.com/1302b1f6cc.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="section">
+        <div class="container">
+            <div class="boxes">
+                <div class="box1">
+                    <div class="box1_top">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span class="span">Yangi foydalanuvchi</span>
+                        <div class="ism">
+                        </div>
+                    </div>
+                    <div class="box1_bottom">
+                        <label class="text">to'liq ism</label>
+                        <input class="name" type="text" id="uname" placeholder="ism familiya">
+                    </div>
+                    <div class="box1_bottom">
+                        <label class="text">Telefon raqamingiz</label>
+                        <input class="name" type="text" id="number" placeholder="+998 00 000 00 00">
+                    </div>
+                    <button id="btn" class="btn">Ro'yxatga qo'shish</button>
+                    <button id="btn2" class="btn2">Ro'yxatga tahrirlash</button>
+                </div>
+                <div class="box2">
+                    <div class="box2_top">
+                        <div class="box2_assd">
+                            <i class="fa-solid fa-users"></i>
+                            <span class="span">Foydalanuvchilar listi</span>
+                        </div>
+                        <span id="ffd">jami: <span id="userspan"></span></span>
+                    </div>
+                    <div class="box2_bottom">
+                        <table>
+                            <thead>
+                                <th>#</th>
+                                <th>FOYDALANUVCHI</th>
+                                <th>TELEFON</th>
+                                <th>AMALLAR</th>
+
+                            </thead>
+                        </table>
+                        <table>
+                            <tbody id="users">
+                            </tbody>
+
+                        </table>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <div class="modal">
+        <i class="fa-solid fa-xmark"></i>
+        <p>maydoni to'ldiring</p>
+    </div>
+
+
+
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
